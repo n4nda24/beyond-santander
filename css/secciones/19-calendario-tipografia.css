@@ -1,0 +1,46 @@
+/* CALENDARIO, AJUSTES DE TIPOGRAFIA Y TOQUES FINALES */
+.fx-btn::after { content: none; }
+.fx .cal { position: absolute; left: 0; top: calc(100% + .5rem); z-index: 60; width: max(100%, 318px); max-width: 92vw; background: var(--papel); border: 1px solid var(--linea); border-radius: 1.4rem; box-shadow: 0 30px 55px -22px rgba(30, 58, 42, .65); padding: 1.1rem 1.1rem .8rem; display: none; transform-origin: top; }
+.fx.open .cal { display: block; animation: ssAbre .22s ease-out; }
+.fx.arriba .cal { top: auto; bottom: calc(100% + .5rem); transform-origin: bottom; }
+.cal-cab { display: flex; align-items: center; justify-content: space-between; margin-bottom: .8rem; }
+.cal-cab strong { font-family: var(--f-titulo); font-size: 1.55rem; font-weight: 600; color: var(--bosque); text-transform: capitalize; }
+.cal-cab strong span { color: var(--tierra); font-weight: 500; }
+.cal-nav { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--linea); background: #fff; color: var(--selva); display: grid; place-items: center; transition: all .2s; }
+.cal-nav:hover:not(:disabled) { background: var(--selva); color: var(--papel); border-color: var(--selva); }
+.cal-nav:disabled { opacity: .3; cursor: not-allowed; }
+.cal-sem, .cal-grid { display: grid; grid-template-columns: repeat(7, 1fr); text-align: center; }
+.cal-sem span { font-size: .68rem; font-weight: 700; letter-spacing: .12em; color: var(--tierra); padding: .3rem 0 .5rem; }
+.cal-grid { gap: 3px; }
+.cal-dia { aspect-ratio: 1; border: 0; border-radius: 50%; background: transparent; font-size: .95rem; color: var(--texto); transition: background .15s, color .15s, transform .15s; }
+.cal-dia.dom { color: var(--tierra); }
+.cal-dia:hover:not(:disabled) { background: var(--salvia); color: var(--bosque); transform: scale(1.08); }
+.cal-dia.hoy { box-shadow: inset 0 0 0 2px var(--ocre); font-weight: 700; }
+.cal-dia.sel { background: var(--selva); color: #fff; font-weight: 700; }
+.cal-dia:disabled { opacity: .3; cursor: not-allowed; }
+.cal-pie { display: flex; justify-content: space-between; border-top: 1px solid var(--linea); margin-top: .6rem; padding-top: .6rem; }
+.cal-pie button { border: 0; background: transparent; font-weight: 600; font-size: .88rem; color: var(--selva); padding: .3rem .6rem; border-radius: .6rem; }
+.cal-pie button:hover { background: var(--salvia); }
+.cal-borrar { color: var(--tierra) !important; }
+input.is-invalid ~ .ss-btn { border-color: #b3392a; animation: sacudir .4s; }
+input.is-valid ~ .ss-btn { border-color: var(--selva); }
+
+.opcional { font-weight: 400; color: var(--suave); font-size: .85em; }
+
+h1, h2, h3, h4, h5 { line-height: 1.18; letter-spacing: -.012em; font-weight: 500; }
+.titulo { font-size: clamp(2rem, 4.4vw, 3.3rem); }
+.hero h1 { font-size: clamp(2.3rem, 4.8vw, 4.1rem); }
+.page-hero h1 { font-size: clamp(2.2rem, 4.8vw, 3.9rem); }
+.dest-hero h1 { font-size: clamp(2.4rem, 5vw, 4.2rem); }
+.brand-text { font-size: 1.4rem; font-weight: 600; }
+.intro-texto { font-size: clamp(1.45rem, 2.9vw, 2.2rem); line-height: 1.35; }
+.cat-info h3, .act-info h3, .slide-info h3, .plato h3, .hosp h3 { font-size: 1.5rem; }
+.calc-total, .stat .num, .clima-temp, .clima-ahora .grados { letter-spacing: -.02em; }
+.cta-final h2, .faq-lado h2 { font-size: clamp(1.8rem, 3.6vw, 2.7rem); }
+.faq .accordion-button { font-size: 1.15rem; }
+.dest-nav .dn { font-size: 1.35rem; }
+.guia-item h3, .llevar-item h3 { font-size: 1.15rem; }
+
+.hero .eyebrow, .cta-final .eyebrow { display: flex; justify-content: center; }
+.hero .eyebrow::before, .cta-final .eyebrow::before { display: none; }
+

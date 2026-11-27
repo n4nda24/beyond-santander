@@ -1,0 +1,21 @@
+/* Beyond Santander - hoja de estilos principal. El orden de los imports importa (cascada). */
+@import url("secciones/01-variables-base.css");
+@import url("secciones/02-layout-botones.css");
+@import url("secciones/03-navbar.css");
+@import url("secciones/04-hero.css");
+@import url("secciones/05-inicio.css");
+@import url("secciones/06-clima-rutas-blog.css");
+@import url("secciones/07-cta-footer-header.css");
+@import url("secciones/08-destinos-ficha.css");
+@import url("secciones/09-formularios.css");
+@import url("secciones/10-multimedia.css");
+@import url("secciones/11-utilidades-responsive.css");
+@import url("secciones/12-temas-ondas-selects.css");
+@import url("secciones/13-hero-tarjetas-calculadora.css");
+@import url("secciones/14-mosaico-guia-parches.css");
+@import url("secciones/15-ventana-cta-pagehero.css");
+@import url("secciones/16-album-contacto-faq.css");
+@import url("secciones/17-ficha-mapa-destino.css");
+@import url("secciones/18-hospedaje-album-llevar.css");
+@import url("secciones/19-calendario-tipografia.css");
+@import url("secciones/20-version-simple.css");

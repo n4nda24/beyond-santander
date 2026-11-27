@@ -1,0 +1,35 @@
+/* CLIMA, RUTAS, TIMELINE Y BLOG */
+.clima-panel { background: var(--papel); border: 1px solid var(--linea); border-radius: 2rem; padding: clamp(1.5rem, 4vw, 2.6rem); box-shadow: var(--sombra); }
+.clima-temp { font-family: var(--f-titulo); font-size: clamp(4.5rem, 9vw, 7rem); font-weight: 500; line-height: .9; color: var(--bosque); }
+.clima-icon { font-size: 4rem; color: var(--ocre); animation: flota 5s ease-in-out infinite; }
+.estado-api { font-size: .78rem; color: var(--suave); }
+.pronostico { display: flex; gap: .6rem; overflow-x: auto; padding-bottom: .3rem; }
+.dia-clima { flex: 1 0 80px; text-align: center; padding: .8rem .3rem; border-radius: 1.1rem; background: var(--crema); font-size: .8rem; color: var(--texto); }
+.dia-clima i { font-size: 1.5rem; color: var(--tierra); display: block; margin: .2rem 0; }
+.dia-clima strong { display: block; font-size: 1rem; }
+
+.nav-rutas { display: flex; flex-wrap: wrap; gap: .6rem; list-style: none; padding: 0; margin: 0 0 2rem; }
+.nav-rutas .nav-link { border-radius: 999px; padding: .65rem 1.3rem; border: 1px solid var(--linea); background: transparent; color: var(--cafe); font-weight: 500; transition: .3s; }
+.nav-rutas .nav-link:hover { border-color: var(--selva); }
+.nav-rutas .nav-link.active { background: var(--selva); color: var(--papel); border-color: var(--selva); }
+.timeline { position: relative; padding-left: 2.2rem; }
+.timeline::before { content: ""; position: absolute; left: 6px; top: .6rem; bottom: .6rem; width: 1px; background: var(--tierra); opacity: .5; }
+.tl-item { position: relative; padding: 0 0 2rem; }
+.tl-item::before { content: ""; position: absolute; left: -2.2rem; top: .45rem; width: 13px; height: 13px; border-radius: 50%; background: var(--papel); border: 2px solid var(--ocre); transition: background .3s, transform .3s; }
+.tl-item:hover::before { background: var(--ocre); transform: scale(1.25); }
+.tl-item .dia { font-size: .72rem; letter-spacing: .2em; text-transform: uppercase; font-weight: 700; color: var(--ocre); }
+.tl-item h4 { font-size: 1.7rem; margin: .2rem 0 .3rem; font-weight: 500; }
+.tl-item p { color: var(--suave); max-width: 34rem; margin: 0; }
+.ruta-img { border-radius: var(--arco); width: 100%; aspect-ratio: 4 / 5; object-fit: cover; max-width: 420px; }
+
+.blog-card { display: block; height: 100%; }
+.blog-card .thumb { aspect-ratio: 4 / 3; overflow: hidden; border-radius: var(--radio); position: relative; }
+.blog-card .thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform 1s; }
+.blog-card:hover .thumb img { transform: scale(1.06); }
+.blog-card .thumb span { position: absolute; left: 1rem; top: 1rem; background: var(--papel); color: var(--bosque); font-size: .7rem; letter-spacing: .12em; text-transform: uppercase; font-weight: 700; padding: .3rem .8rem; border-radius: 999px; }
+.blog-card h3 { font-size: 1.6rem; font-weight: 500; margin: 1rem 0 .4rem; }
+.blog-card p { color: var(--suave); font-size: .95rem; }
+.leer-mas { font-weight: 600; color: var(--selva); position: relative; }
+.leer-mas::after { content: ""; position: absolute; left: 0; right: 0; bottom: -3px; height: 1px; background: currentColor; transform: scaleX(0); transform-origin: left; transition: transform .35s; }
+.blog-card:hover .leer-mas::after { transform: scaleX(1); }
+

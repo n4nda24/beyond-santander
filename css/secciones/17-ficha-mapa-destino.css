@@ -1,0 +1,112 @@
+/* AJUSTES GLOBALES, FICHA V2, POPUP DE MAPA, HERO DE DESTINO */
+.sec, .filtros-bar { isolation: isolate; }
+.onda svg.lejos { opacity: .22; height: 125%; animation-duration: 56s; }
+.onda svg.atras { opacity: .45; height: 110%; animation-duration: 38s; }
+.footer { isolation: isolate; }
+.footer-cable { display: none; }
+.sendero-h { bottom: clamp(60px, 8vw, 116px); }
+.cta-final .sendero-h { bottom: .9rem; z-index: 2; }
+.cta-final .sendero-h svg { filter: brightness(1.5) saturate(.8); }
+.cta-sol { opacity: .55; z-index: 0 !important; }
+@media (max-width: 767.98px) { .cta-sol { width: 130px; right: -30px; top: -30px; } .cta-final { padding-bottom: 9.5rem; } }
+.sec:has(.ss.open), .filtros-bar:has(.ss.open) { z-index: 30; }
+
+.ficha .modal-dialog { max-width: 920px; }
+.ficha-hero { height: 210px; padding: 1.3rem 1.8rem; }
+.ficha-hero h2 { font-size: clamp(2rem, 4.4vw, 2.9rem); }
+.ficha-datos { display: grid; grid-template-columns: repeat(4, 1fr); background: var(--crema); border-bottom: 1px solid var(--linea); flex-shrink: 0; }
+.fd { position: relative; padding: .9rem 1.2rem .9rem 3.1rem; border-right: 1px solid var(--linea); }
+.fd:last-child { border-right: 0; }
+.fd i { position: absolute; left: 1.1rem; top: 1.1rem; font-size: 1.3rem; color: var(--tierra); }
+.fd small { display: block; font-size: .62rem; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; color: var(--tierra); }
+.fd strong { display: block; font-size: 1.02rem; line-height: 1.25; color: var(--bosque); }
+.fd em { display: block; font-style: normal; font-size: .78rem; color: var(--suave); }
+.ficha-cuerpo { padding: 1.3rem 1.8rem 1.8rem !important; }
+.ficha-tabs { list-style: none; display: flex; flex-wrap: wrap; gap: .4rem; padding: 0 0 1rem; margin: 0 0 1.4rem; border-bottom: 1px solid var(--linea); }
+.ficha-tabs button { border: 1px solid var(--linea); background: transparent; border-radius: 999px; padding: .5rem 1.05rem; font-weight: 600; font-size: .9rem; color: var(--texto); transition: all .25s; display: inline-flex; align-items: center; gap: .45rem; }
+.ficha-tabs button i { color: var(--tierra); }
+.ficha-tabs button:hover { border-color: var(--selva); }
+.ficha-tabs button.active { background: var(--selva); border-color: var(--selva); color: #fff; }
+.ficha-tabs button.active i { color: var(--ocre); }
+.ficha .tab-content { min-height: 300px; }
+.ficha-lead { font-size: 1.12rem; line-height: 1.75; color: var(--texto); max-width: 46rem; margin-bottom: 1.6rem; }
+.ficha-sub { font-family: var(--f-texto); font-size: .72rem; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; color: var(--tierra); margin: 0 0 .8rem; }
+.precio-lista { display: grid; gap: .6rem; }
+.precio-fila { display: flex; align-items: center; justify-content: space-between; gap: 1rem; background: #fff; border: 1px solid var(--linea); border-radius: 1rem; padding: .8rem 1.1rem; }
+.precio-fila strong { display: block; color: var(--bosque); }
+.precio-fila small { display: block; color: var(--suave); font-size: .84rem; line-height: 1.35; }
+.precio-fila > span { flex: none; font-family: var(--f-titulo); font-size: 1.3rem; font-weight: 600; color: var(--selva); white-space: nowrap; }
+.ficha-vacio { color: var(--suave); background: var(--crema); border-radius: 1rem; padding: .9rem 1.1rem; margin: 0; }
+.clima-ahora { display: flex; align-items: center; flex-wrap: wrap; gap: 1.2rem; background: var(--crema); border-radius: 1.2rem; padding: 1.1rem 1.4rem; margin-bottom: 1.4rem; }
+.clima-ahora > i { font-size: 3.2rem; color: var(--ocre); }
+.clima-ahora .grados { font-family: var(--f-titulo); font-size: 3rem; line-height: 1; color: var(--bosque); }
+.clima-ahora ul { list-style: none; margin: 0 0 0 auto; padding: 0; display: grid; gap: .2rem; font-size: .92rem; color: var(--suave); }
+.clima-ahora ul i { color: var(--tierra); margin-right: .4rem; }
+.ficha .pronostico { display: grid; grid-template-columns: repeat(5, 1fr); gap: .6rem; overflow: visible; }
+.ficha .dia-clima { min-width: 0; }
+@media (max-width: 767.98px) {
+  .ficha-datos { grid-template-columns: repeat(2, 1fr); }
+  .fd:nth-child(2) { border-right: 0; } .fd:nth-child(-n+2) { border-bottom: 1px solid var(--linea); }
+  .ficha-cuerpo { padding: 1.1rem 1.1rem 1.5rem !important; }
+  .ficha .pronostico { grid-template-columns: repeat(3, 1fr); }
+  .clima-ahora ul { margin-left: 0; }
+  .ficha-hero { height: 190px; padding: 1.1rem; }
+}
+
+.leaflet-popup-content-wrapper { padding: 0; overflow: hidden; border-radius: 1.1rem; box-shadow: 0 18px 40px -16px rgba(30, 58, 42, .6); }
+.leaflet-popup-content { margin: 0 !important; width: auto !important; font-family: var(--f-texto); }
+.leaflet-container a.leaflet-popup-close-button { top: 8px; right: 8px; width: 28px; height: 28px; border-radius: 50%; background: rgba(251, 248, 241, .92); color: var(--bosque); font-size: 18px; line-height: 28px; padding: 0; z-index: 5; }
+.mapa-pop img { width: 100%; height: 130px; object-fit: cover; display: block; }
+.mp-cuerpo { padding: .9rem 1.1rem 1.1rem; }
+.mp-cat { font-size: .62rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--tierra); }
+.mapa-pop h4 { font-family: var(--f-titulo); font-size: 1.6rem; font-weight: 600; margin: .1rem 0 .3rem; color: var(--bosque); }
+.mapa-pop p { font-size: .85rem; line-height: 1.45; color: var(--suave); margin: 0 0 .6rem; }
+.mapa-pop ul { list-style: none; padding: 0; margin: 0 0 .8rem; display: grid; grid-template-columns: 1fr 1fr; gap: .25rem .6rem; font-size: .8rem; }
+.mapa-pop li i { color: var(--tierra); margin-right: .3rem; }
+.mp-pie { display: flex; align-items: center; justify-content: space-between; gap: .6rem; border-top: 1px solid var(--linea); padding-top: .7rem; font-size: .8rem; }
+.mp-pie strong { display: block; font-family: var(--f-titulo); font-size: 1.2rem; color: var(--selva); }
+.mp-pie .btn-cta { padding: .45rem 1rem; font-size: .82rem; }
+.mapa-pop img { height: 110px; }
+.mapa-pop p { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.mapa-pop { min-width: 250px; }
+.mapa-pop ul { grid-template-columns: 1fr; }
+@media (min-width: 400px) { .mapa-pop ul { grid-template-columns: 1fr 1fr; } }
+
+.dest-hero { position: relative; padding: clamp(120px, 13vw, 150px) 0 clamp(4.5rem, 8vw, 6.5rem); background: linear-gradient(180deg, #F8F3E7 0%, #EFE6D0 70%, #E9DFC4 100%); overflow: hidden; isolation: isolate; }
+.dh-sol { position: absolute; width: clamp(220px, 30vw, 420px); right: -4%; top: -6%; z-index: -1; animation: respira 8s ease-in-out infinite; }
+.dest-hero h1 { font-size: clamp(2.8rem, 6vw, 5rem); font-weight: 500; margin: .8rem 0 1rem; }
+.dest-hero .breadcrumb-bs, .dest-hero .breadcrumb-bs a { color: var(--tierra); font-size: .85rem; letter-spacing: .08em; }
+.dest-hero .chip-cat { position: static; display: inline-block; }
+.dh-prov { color: var(--tierra); font-weight: 600; margin: 1rem 0 0; }
+.dest-arco { position: relative; max-width: 420px; margin-inline: auto; padding: 14px; border-radius: 999px 999px 1.6rem 1.6rem; background: var(--papel); box-shadow: 0 30px 60px -28px rgba(30, 58, 42, .55); }
+.dest-arco::before { content: ""; position: absolute; inset: -14px 14px 14px -14px; border: 1.5px solid var(--ocre); border-radius: 999px 999px 1.6rem 1.6rem; z-index: -1; }
+.dest-arco img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 999px 999px 1.2rem 1.2rem; }
+.dest-arco .cat-sticker { left: auto; right: 6px; top: auto; bottom: 28px; }
+.dest-datos-wrap { position: relative; z-index: 5; margin-top: -3.2rem; }
+.dest-datos { display: grid; grid-template-columns: repeat(4, 1fr); background: var(--papel); border-radius: 1.6rem; border: 1px solid var(--linea); box-shadow: 0 30px 60px -30px rgba(30, 58, 42, .55); overflow: hidden; }
+.dest-datos .fd { padding: 1.2rem 1.2rem 1.2rem 3.4rem; }
+.dest-datos .fd i { top: 1.4rem; left: 1.2rem; font-size: 1.5rem; }
+.dest-datos .fd strong { font-size: 1.15rem; }
+.act-grande { grid-template-columns: repeat(2, 1fr); gap: .9rem; }
+.act-grande li { padding: 1.1rem 1.2rem; font-size: 1.05rem; }
+.act-grande li i { font-size: 1.5rem; }
+#miniMapa { height: 100%; min-height: 380px; border-radius: 1.4rem; border: 1px solid rgba(245, 239, 226, .2); z-index: 1; }
+.sec-cafe .ruta-card { background: var(--crema); }
+.dest-clima { background: var(--papel); border: 1px solid var(--linea); border-radius: 1.6rem; padding: 1.8rem; box-shadow: var(--sombra-s); }
+.dest-clima .pronostico { display: grid; grid-template-columns: repeat(5, 1fr); gap: .8rem; overflow: visible; }
+.dest-clima .dia-clima { min-width: 0; }
+.llevar-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1.1rem; }
+.llevar-grid .guia-item { padding: 1.6rem 1.4rem; }
+.llevar-grid .guia-item h3 { font-size: 1.35rem; margin: 0; }
+.dest-nav .dn { display: flex; align-items: center; gap: 1rem; padding: 1.2rem 1.5rem; border: 1px solid var(--linea); border-radius: 1.2rem; background: var(--papel); color: var(--bosque); font-family: var(--f-titulo); font-size: 1.6rem; transition: transform .3s, border-color .3s, box-shadow .3s; }
+.dest-nav .dn small { display: block; font-family: var(--f-texto); font-size: .66rem; letter-spacing: .16em; text-transform: uppercase; color: var(--tierra); }
+.dest-nav .dn i { font-size: 1.4rem; color: var(--selva); transition: transform .3s; }
+.dest-nav .dn.der { justify-content: space-between; text-align: right; }
+.dest-nav .dn:hover { border-color: var(--selva); box-shadow: var(--sombra-s); transform: translateY(-3px); color: var(--bosque); }
+.dest-nav .dn:hover i { transform: translateX(-4px); } .dest-nav .dn.der:hover i { transform: translateX(4px); }
+@media (max-width: 991.98px) { .dest-datos { grid-template-columns: repeat(2, 1fr); } .dest-datos .fd:nth-child(2) { border-right: 0; } .dest-datos .fd:nth-child(-n+2) { border-bottom: 1px solid var(--linea); } #miniMapa { min-height: 320px; } }
+@media (max-width: 575.98px) { .act-grande { grid-template-columns: 1fr; } .dest-clima .pronostico { grid-template-columns: repeat(3, 1fr); } .dest-clima { padding: 1.1rem; } }
+#llegar .ruta-card { height: auto; }
+.mini-tip { background: var(--papel); border: 0; border-radius: .6rem; color: var(--bosque); font-weight: 700; box-shadow: 0 6px 14px rgba(0, 0, 0, .25); padding: .3rem .7rem; }
+.mini-tip::before { border-top-color: var(--papel) !important; }
+

@@ -1,0 +1,117 @@
+/* ==========================================================
+   VERSIÓN SIMPLE — mismo contenido, menos adornos.
+   Se carga después de styles.css y solo apaga lo decorativo:
+   ondas, dibujos animados, hormigas, marcos y rotaciones.
+   ========================================================== */
+
+/* ---- sin elementos decorativos ---- */
+.onda, .deco, .sendero-h, .montes, .footer-cable, .cta-sol, .cta-cable, .cta-montes,
+.dh-sol, .faq-signo, .hero-escena, .page-escena, .cat-sticker, .dest-arco .cat-sticker,
+.act-sello, .contacto-cards::after, .cat-card::before, .cat-card::after,
+.slide-card::after, .dest-arco::before, .dest-arco::after, .ventana .alfeizar,
+.ventana-vidrio::before, .ventana-vidrio::after, .hosp::before, .estado::before { display: none !important; }
+
+/* ---- sin animaciones ni efectos de entrada ---- */
+*, *::before, *::after { animation: none !important; scroll-behavior: auto !important; }
+.spinner-border { animation: spinner-border .75s linear infinite !important; }
+.reveal { opacity: 1 !important; transform: none !important; transition: none !important; }
+.cat-card:hover, .act:hover, .act.abierta, .hosp:hover, .guia-item:hover, .plato:hover, .llevar-item:hover,
+.slide-card:hover, .dato-card:hover, .dn:hover, .estilo:hover i, .btn-cta:hover { transform: none !important; }
+img { transition: none !important; }
+.cat-card:hover img, .act:hover > img, .hosp:hover img, .slide-card:hover img { transform: none !important; }
+
+/* ---- secciones planas, más aire entre ellas ---- */
+.sec { padding: clamp(3rem, 6vw, 5rem) 0; margin-bottom: 0; }
+.footer { margin-top: 0; }
+main > section:last-child { padding-bottom: clamp(3rem, 6vw, 5rem); }
+
+/* ---- portada: foto de fondo en vez de la ilustración ---- */
+.hero { background: linear-gradient(rgba(20, 38, 28, .55), rgba(20, 38, 28, .68)), url("../../img/canon.webp") center / cover; padding-bottom: clamp(6rem, 10vw, 8rem); }
+.hero h1, .hero .lead-s { color: #fff; }
+.hero h1 em { color: var(--ocre); }
+.hero .eyebrow { color: var(--ocre); }
+.buscador-wrap { margin-top: -3rem; }
+
+/* ---- cabeceras de páginas internas planas ---- */
+.page-hero { padding-bottom: 3rem; background: var(--crema); }
+.dest-hero { padding-bottom: 5rem; background: var(--crema); }
+.dest-datos-wrap { margin-top: -2.4rem; }
+
+/* ---- imágenes con esquinas redondeadas simples (sin arcos ni marcos de madera) ---- */
+.slide-card { border: 0; border-radius: 1.2rem; background: var(--bosque); box-shadow: var(--sombra-s); }
+.dest-arco { padding: 0; margin-bottom: 0; background: none; box-shadow: none; border-radius: 1.2rem; }
+.dest-arco img { border-radius: 1.2rem; box-shadow: var(--sombra-s); aspect-ratio: 4 / 3; }
+.ventana { padding: 0; filter: none; }
+.ventana-vidrio { padding: 0; background: none; box-shadow: none; border-radius: 1.2rem; }
+.ventana .ruta-img { border-radius: 1.2rem; box-shadow: var(--sombra-s); aspect-ratio: 4 / 3; }
+.cat-foto { border-radius: 0; }
+
+/* ---- álbum: cuadrícula uniforme ---- */
+.album { grid-auto-rows: 220px; gap: 1rem; }
+.album .album-item:nth-child(n) { grid-column: auto; grid-row: auto; transform: none; background: none; padding: 0; border: 0; border-radius: 1.2rem; overflow: hidden; box-shadow: var(--sombra-s); }
+.album .album-item:nth-child(n) img { border-radius: 0; }
+.album .album-item:nth-child(n)::before { display: none; }
+.album .album-item:nth-child(n)::after { content: ""; display: block; position: absolute; inset: 45% 0 0; background: linear-gradient(0deg, rgba(20, 38, 28, .85), transparent); }
+.album .album-item:nth-child(n) figcaption { left: 1rem; right: 1rem; bottom: .8rem; text-align: left; color: var(--papel); font-style: normal; font-size: 1.15rem; }
+.album .album-item:nth-child(n) figcaption small { display: block; }
+
+/* ---- listas y tarjetas más tranquilas ---- */
+.mosaico > div:nth-child(n) figure { transform: none; }
+.hosp-foto, .hosp-img { overflow: hidden; }
+.hosp-ico { transform: none !important; position: static; margin: 1rem 0 0 1.2rem; }
+.hosp-foto .hosp-ico { position: absolute; left: 1rem; bottom: 1rem; transform: none !important; }
+.hosp-cuerpo { padding-top: 1.4rem; }
+.llevar-item, .guia-item { transform: none; }
+.li-svg { transform: none !important; }
+
+/* ---- calculadora, mapa y formularios: sin cambios de contenido ---- */
+
+/* ---- página de destino: franja de datos integrada, sin cortes de color ---- */
+.sec:has(.dest-datos-wrap) { background: var(--crema); padding: 0 0 clamp(2.5rem, 5vw, 4rem); margin-top: -1px; }
+.dest-hero { padding-bottom: 2rem; }
+.dest-datos-wrap { margin-top: 0; }
+.dest-datos { box-shadow: none; border: 1px solid var(--linea); border-radius: 1.2rem; background: var(--papel); }
+#hacer { background: var(--papel); }
+
+
+/* ==========================================================
+   Aspecto más básico: tipografías del sistema, esquinas casi
+   rectas, sin sombras, barra de menú plana y botones sencillos.
+   ========================================================== */
+.eyebrow::before { display: none; }
+.hero .eyebrow, .cta-final .eyebrow { justify-content: center; }
+
+/* esquinas casi rectas y sin sombras */
+.btn-cta, .btn-ghost, .chip, .chip-cat, .act-tab, .chip-filtro, .estilo, .ss-btn, .form-control, .form-select,
+.cat-card, .act, .hosp, .plato, .guia-item, .llevar-item, .dato-card, .precio-fila, .reg-card, .reg-precio, .faq-item, .faq-lado,
+.calc-panel, .calc-res, .clima-panel, .dest-datos, .buscador, .cta-final, .form-card, .ruta-card, .aliado, .slide-card,
+.cal, .ss-lista, .alerta-dinamica, .audio-card, .video-wrap, .album .album-item:nth-child(n), .contacto-cards, .stat,
+.dest-arco img, .ventana .ruta-img, .hosp-ico, .dc-ico, .li-svg, .check-tarjeta label, .blog-card, .dest-card, .pronostico .dia-clima,
+.dia-clima, .nav-rutas .nav-link, .chk-extra span, .llevar-chips span, .reg-chips span, .reg-cod, .estado, .btn-wa { border-radius: 16px !important; }
+.btn-cta, .btn-ghost, .act-tab, .chip-filtro, .nav-rutas .nav-link, .btn-wa { border-radius: 12px !important; }
+.cat-card, .act, .hosp, .plato, .guia-item, .llevar-item, .dato-card, .reg-card, .faq-item, .calc-panel, .dest-datos, .buscador,
+.cta-final, .form-card, .slide-card, .aliado, .album .album-item:nth-child(n), .dest-arco img, .ventana .ruta-img, .cal, .ss-lista,
+.btn-cta:hover, .contacto-cards, .audio-card { box-shadow: none !important; }
+.cat-card, .hosp, .reg-card, .dato-card, .faq-item, .calc-panel, .aliado, .form-card, .buscador, .dest-datos { border: 1px solid #cfcfc8; }
+.btn-cta { padding: .65rem 1.3rem; font-weight: 600; }
+.btn-ghost { padding: .6rem 1.2rem; }
+.li-svg, .plato-svg { filter: none; }
+
+/* colores de fondo más planos */
+.sec-crema, .sec-arena, .sec-salvia { --bg: #f2f2ec; }
+.hero .lead-s { font-size: 1.05rem; }
+.cta-final { background: #2E5A3F; }
+
+/* formularios y calculadora sin florituras */
+.estilo.activo, .act-tab.activo, .chip-filtro.activo { box-shadow: none; }
+.barra .riel, .barra .riel span, .rb-riel, .rb-riel span { border-radius: 2px; }
+.footer { border-top: 4px solid var(--ocre); }
+
+/* el botón del menú conserva su forma de píldora para que coincida con la barra redondeada */
+.navbar-bs .btn-cta { border-radius: 999px !important; }
+
+/* esquinas algo más redondeadas también en imágenes y bloques grandes */
+.slide-card, .dest-arco img, .ventana .ruta-img, .album .album-item:nth-child(n), .cat-foto, .hosp-foto, .hosp-img, .calc-res, .calc-panel, .faq-lado, .cta-final, .audio-card, .video-wrap, .reg-precio { border-radius: 18px !important; }
+.hosp, .cat-card, .act { overflow: hidden; }
+.chip, .chip-cat, .act-tab, .chip-filtro, .check-tarjeta label, .chk-extra span, .llevar-chips span, .reg-chips span, .estado { border-radius: 14px !important; }
+.navbar-bs .btn-cta { border-radius: 999px !important; }

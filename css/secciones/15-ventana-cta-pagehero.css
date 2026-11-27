@@ -1,0 +1,37 @@
+/* VENTANA, CTA FINAL, PAGE HERO */
+.ventana { position: relative; display: inline-block; width: 100%; max-width: 440px; padding: 0 0 26px; filter: drop-shadow(0 28px 30px rgba(58, 35, 21, .35)); }
+.ventana-vidrio { position: relative; padding: 18px; border-radius: 999px 999px .8rem .8rem; background: linear-gradient(145deg, #A97145, #5A3A24 55%, #3A2315); box-shadow: inset 0 0 0 3px rgba(255, 255, 255, .12), inset 0 0 0 8px rgba(0, 0, 0, .18); }
+.ventana .ruta-img { display: block; width: 100%; max-width: none; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 999px 999px .3rem .3rem; box-shadow: inset 0 0 30px rgba(0, 0, 0, .35); }
+
+.ventana-vidrio::before { content: ""; position: absolute; top: 18px; bottom: 18px; left: 50%; width: 12px; margin-left: -6px; background: linear-gradient(90deg, #6B4529, #A97145, #6B4529); box-shadow: 0 0 6px rgba(0, 0, 0, .35); z-index: 2; pointer-events: none; }
+.ventana-vidrio::after { content: ""; position: absolute; left: 18px; right: 18px; top: 52%; height: 12px; margin-top: -6px; background: linear-gradient(180deg, #6B4529, #A97145, #6B4529); box-shadow: 0 0 6px rgba(0, 0, 0, .35); z-index: 2; pointer-events: none; }
+.ventana .alfeizar { position: absolute; left: -4%; right: -4%; bottom: 0; height: 26px; border-radius: .5rem; background: linear-gradient(180deg, #E8DCC4, #BFAE8C); box-shadow: 0 6px 10px rgba(0, 0, 0, .25); }
+.ventana .alfeizar::before { content: ""; position: absolute; left: 10%; bottom: 100%; width: 34px; height: 30px; border-radius: 4px 4px 10px 10px; background: #B5593A; }
+.ventana .alfeizar::after { content: ""; position: absolute; left: calc(10% + 6px); bottom: calc(100% + 28px); width: 22px; height: 26px; background: radial-gradient(circle at 50% 60%, #3F7A47 0 55%, transparent 58%); }
+
+.cta-final { position: relative; overflow: hidden; isolation: isolate; padding: clamp(3.5rem, 7vw, 6rem) 1.5rem clamp(7rem, 12vw, 10rem); background: linear-gradient(180deg, #2E5A3F 0%, #1E3A2A 100%); }
+.cta-final::before { content: none; }
+.cta-final > * { position: relative; z-index: 2; }
+.cta-sol { position: absolute !important; z-index: 1 !important; width: clamp(160px, 22vw, 280px); right: 8%; top: 8%; animation: respira 8s ease-in-out infinite; }
+.cta-montes { position: absolute !important; left: 0; right: 0; bottom: -1px; width: 100%; height: clamp(90px, 14vw, 170px); z-index: 1 !important; fill: #14291D; }
+.cta-montes path:first-child { fill: #17301F; }
+.cta-montes path:last-child { fill: #0F2217; }
+.cta-cable { position: absolute !important; left: 0; right: 0; top: 2.2rem; height: 3.4rem; z-index: 1 !important; pointer-events: none; }
+.cta-cable::before { content: ""; position: absolute; left: 0; right: 0; top: .3rem; height: 2px; background: rgba(245, 239, 226, .35); }
+.cta-cable svg { position: absolute; top: .3rem; left: -60px; width: 30px; animation: cabina 26s linear infinite; }
+.cta-datos { display: flex; flex-wrap: wrap; justify-content: center; gap: .6rem 1.6rem; margin: 2rem 0 0; padding: 0; font-size: .9rem; color: rgba(245, 239, 226, .8); }
+.cta-datos i { color: var(--ocre); margin-right: .35rem; }
+.cta-final .btn-ghost { color: var(--crema); }
+@media (prefers-reduced-motion: reduce) { .cta-sol, .cta-cable svg { animation: none !important; } }
+
+.page-hero { position: relative; padding-top: clamp(112px, 12vw, 140px); background: linear-gradient(180deg, #F8F3E7 0%, #EFE6D0 62%, #E5D9BC 100%); overflow: hidden; isolation: isolate; }
+.page-hero .hero-texto { padding-bottom: .5rem; }
+.page-hero h1 { font-size: clamp(2.5rem, 5.4vw, 4.6rem); font-weight: 500; margin: .4rem auto 1rem; color: var(--bosque); }
+.page-hero h1 em { font-style: italic; color: var(--selva); }
+.page-hero .lead-s { margin: 0 auto; max-width: 40rem; }
+.page-hero .breadcrumb-bs, .page-hero .breadcrumb-bs a { color: var(--tierra); font-size: .85rem; letter-spacing: .08em; }
+.page-hero .breadcrumb-bs a:hover { color: var(--selva); }
+.page-escena { position: relative; margin-top: 0; }
+.page-escena svg { aspect-ratio: 1600 / 330; min-height: 200px; width: 100%; height: auto; display: block; }
+
+@media (max-width: 575.98px) { .ventana .alfeizar { left: 0; right: 0; } }

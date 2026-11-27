@@ -1,0 +1,31 @@
+/* SECCIONES, TIPOGRAFIA Y BOTONES */
+.sec { padding: clamp(4.5rem, 9vw, 8rem) 0; position: relative; }
+.sec-crema { background: var(--crema); }
+.sec-bosque { background: var(--bosque); color: var(--crema); }
+.sec-bosque h2, .sec-bosque h3 { color: var(--papel); }
+
+.eyebrow { display: inline-flex; align-items: center; gap: .8rem; font-size: .74rem; letter-spacing: .22em; text-transform: uppercase; font-weight: 600; color: var(--tierra); }
+.eyebrow::before { content: ""; width: 2rem; height: 1px; background: currentColor; }
+.sec-bosque .eyebrow { color: var(--ocre); }
+.titulo { font-size: clamp(2.3rem, 5vw, 3.9rem); font-weight: 500; }
+.titulo em { font-style: italic; color: var(--selva); font-weight: 500; }
+.sec-bosque .titulo em { color: var(--ocre); }
+.lead-s { color: var(--suave); font-size: 1.1rem; max-width: 36rem; }
+.sec-bosque .lead-s { color: rgba(245, 239, 226, .72); }
+
+.btn-cta, .btn-ghost { display: inline-flex; align-items: center; gap: .6rem; border-radius: 999px; padding: .85rem 1.7rem; font-weight: 600; font-size: .95rem; border: 1.5px solid transparent; cursor: pointer; transition: background .3s, color .3s, transform .3s, border-color .3s; position: relative; }
+.btn-cta { background: var(--selva); color: var(--papel); }
+.btn-cta:hover { background: var(--bosque); color: var(--papel); transform: translateY(-2px); }
+.btn-cta i { transition: transform .3s; }
+.btn-cta:hover i { transform: translateX(4px); }
+.btn-oro { background: var(--ocre); color: var(--bosque); }
+.btn-oro:hover { background: #d8a64f; color: var(--bosque); }
+.btn-ghost { border-color: currentColor; color: var(--bosque); background: transparent; }
+.btn-ghost:hover { background: var(--bosque); color: var(--papel); border-color: var(--bosque); }
+.btn-ghost-dark { color: var(--bosque); }
+.sec-bosque .btn-ghost, .cta-final .btn-ghost { color: var(--crema); }
+.sec-bosque .btn-ghost:hover, .cta-final .btn-ghost:hover { background: var(--crema); color: var(--bosque); border-color: var(--crema); }
+.link-sub { position: relative; font-weight: 600; color: var(--selva); }
+.link-sub::after { content: ""; position: absolute; left: 0; right: 0; bottom: -3px; height: 1px; background: currentColor; transform-origin: left; transition: transform .35s; }
+.link-sub:hover::after { transform: scaleX(.3); }
+

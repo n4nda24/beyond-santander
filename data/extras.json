@@ -1,0 +1,415 @@
+{
+ "provincias": [
+  {
+   "id": "guanenta",
+   "nombre": "Guanentá",
+   "icono": "bi-water",
+   "color": "#0096C7",
+   "texto": "El corazón de la aventura: San Gil, Barichara, Curití y el Cañón del Chicamocha.",
+   "destinos": [
+    "san-gil",
+    "panachi",
+    "curiti",
+    "barichara"
+   ]
+  },
+  {
+   "id": "comunera",
+   "nombre": "Comunera",
+   "icono": "bi-flag-fill",
+   "color": "#9B2226",
+   "texto": "Tierra de comuneros, historia viva y pozos rojizos entre quebradas.",
+   "destinos": [
+    "socorro",
+    "las-gachas"
+   ]
+  },
+  {
+   "id": "soto-norte",
+   "nombre": "Soto Norte",
+   "icono": "bi-cloud-fog2-fill",
+   "color": "#606C38",
+   "texto": "Alta montaña, minería histórica y el Páramo de Santurbán.",
+   "destinos": [
+    "santurban"
+   ]
+  },
+  {
+   "id": "garcia-rovira",
+   "nombre": "García Rovira",
+   "icono": "bi-mountain",
+   "color": "#C85A32",
+   "texto": "Montañas del oriente santandereano, aún por descubrir.",
+   "destinos": []
+  },
+  {
+   "id": "velez",
+   "nombre": "Vélez",
+   "icono": "bi-gem",
+   "color": "#3D5A80",
+   "texto": "Bosques kársticos, cavernas y tradición bocadillera.",
+   "destinos": [
+    "el-penon"
+   ]
+  },
+  {
+   "id": "yariguies",
+   "nombre": "Yariguíes",
+   "icono": "bi-tsunami",
+   "color": "#023E8A",
+   "texto": "Del clima de seda de Zapatoca al espejo de agua de Topocoro.",
+   "destinos": [
+    "zapatoca",
+    "topocoro",
+    "mesa-de-los-santos"
+   ]
+  }
+ ],
+ "gastronomia": [
+  {
+   "nombre": "Cabrito",
+   "icono": "bi-fire",
+   "descripcion": "Asado o en salsa, es el plato insignia de Santander. Se acompaña con pepitoria y papa.",
+   "dondeProbar": "Girón y la ruta del Chicamocha",
+   "color": "#C85A32",
+   "precio": 38000
+  },
+  {
+   "nombre": "Pepitoria",
+   "icono": "bi-droplet-half",
+   "descripcion": "Arroz preparado con las vísceras del cabrito y su sangre; un sabor intenso y ancestral.",
+   "dondeProbar": "Girón y Zapatoca",
+   "color": "#9E2A2B",
+   "precio": 16000
+  },
+  {
+   "nombre": "Mute santandereano",
+   "icono": "bi-cup-hot-fill",
+   "descripcion": "Sopa contundente de maíz, carnes y tubérculos que se sirve los fines de semana.",
+   "dondeProbar": "Socorro y Barichara",
+   "color": "#B07D62",
+   "precio": 22000
+  },
+  {
+   "nombre": "Hormigas culonas",
+   "icono": "bi-bug-fill",
+   "descripcion": "Hormigas tostadas con sal: crujientes, proteicas y emblema de la región desde tiempos guane.",
+   "dondeProbar": "Barichara y San Gil",
+   "color": "#582F0E",
+   "precio": 12000
+  },
+  {
+   "nombre": "Carne oreada",
+   "icono": "bi-sun-fill",
+   "descripcion": "Carne secada al sol y al aire, asada a la parrilla con yuca y arepa.",
+   "dondeProbar": "Bucaramanga y San Gil",
+   "color": "#E59A24",
+   "precio": 32000
+  },
+  {
+   "nombre": "Bocadillo veleño",
+   "icono": "bi-gift-fill",
+   "descripcion": "Dulce de guayaba envuelto en hoja de bijao, tradición de la provincia de Vélez.",
+   "dondeProbar": "Vélez y El Peñón",
+   "color": "#1E5631",
+   "precio": 5000
+  }
+ ],
+ "rutas": [
+  {
+   "id": "colonial",
+   "titulo": "Ruta colonial en 3 días",
+   "icono": "bi-bank2",
+   "color": "#B07D62",
+   "resumen": "De los empedrados de Girón a la tapia pisada de Barichara.",
+   "dias": [
+    {
+     "dia": "Día 1",
+     "titulo": "Girón y Bucaramanga",
+     "detalle": "Casco histórico, Basílica del Señor de los Milagros, Puente de las Nieves y cena de cabrito."
+    },
+    {
+     "dia": "Día 2",
+     "titulo": "Barichara",
+     "detalle": "Calles empedradas, Catedral de la Inmaculada, talleres de talla en piedra y atardecer en el mirador."
+    },
+    {
+     "dia": "Día 3",
+     "titulo": "Camino Real a Guane",
+     "detalle": "Caminata de 9 km por el Camino Real, museo paleontológico y regreso por San Gil."
+    }
+   ]
+  },
+  {
+   "id": "extremo",
+   "titulo": "Fin de semana extremo en San Gil",
+   "icono": "bi-lightning-charge-fill",
+   "color": "#E85D04",
+   "resumen": "Adrenalina para dos días llenos de agua, aire y cañón.",
+   "dias": [
+    {
+     "dia": "Sábado",
+     "titulo": "Río Fonce y cuevas",
+     "detalle": "Rafting por la mañana, almuerzo en el malecón y espeleología en la Cueva de la Vaca."
+    },
+    {
+     "dia": "Domingo",
+     "titulo": "Parapente y Chicamocha",
+     "detalle": "Vuelo en parapente sobre el cañón y teleférico del PANACHI antes de regresar."
+    }
+   ]
+  },
+  {
+   "id": "naturaleza",
+   "titulo": "Agua, café y páramo en 4 días",
+   "icono": "bi-tree-fill",
+   "color": "#1B4332",
+   "resumen": "Un recorrido de naturaleza de lo cálido a lo frío.",
+   "dias": [
+    {
+     "dia": "Día 1",
+     "titulo": "Mesa de Los Santos",
+     "detalle": "Tour cafetero en Hacienda El Roble y noche de glamping con vista al cañón."
+    },
+    {
+     "dia": "Día 2",
+     "titulo": "Topocoro",
+     "detalle": "Paseo en lancha por el embalse y pesca deportiva."
+    },
+    {
+     "dia": "Día 3",
+     "titulo": "Las Gachas",
+     "detalle": "Pozos rojizos de la quebrada, baño natural y fotografía."
+    },
+    {
+     "dia": "Día 4",
+     "titulo": "Santurbán",
+     "detalle": "Senderismo por el páramo entre frailejones y lagunas. ¡Lleva abrigo!"
+    }
+   ]
+  }
+ ],
+ "blog": [
+  {
+   "titulo": "Santandereanidad: carácter, franqueza y tradición",
+   "categoria": "Cultura",
+   "tiempo": "5 min",
+   "img": "socorro",
+   "resumen": "Por qué el \"berraco\" santandereano es tan reconocido y qué hay detrás de su fama de gente franca."
+  },
+  {
+   "titulo": "Fique: la fibra que teje la identidad de Curití",
+   "categoria": "Artesanías",
+   "tiempo": "4 min",
+   "img": "curiti",
+   "resumen": "Del cultivo al telar: así se convierte una planta en bolsos, alpargatas y tapetes."
+  },
+  {
+   "titulo": "Guía de turismo sostenible en Santurbán",
+   "categoria": "Sostenibilidad",
+   "tiempo": "6 min",
+   "img": "santurban",
+   "resumen": "Reglas simples para visitar el páramo sin dejar huella: senderos, agua y fauna."
+  }
+ ],
+ "aliados": [
+  {
+   "nombre": "Aventuras del Fonce",
+   "tipo": "Agencia de aventura",
+   "ciudad": "San Gil",
+   "rnt": "RNT 00000",
+   "icono": "bi-compass-fill",
+   "whatsapp": "573000000001"
+  },
+  {
+   "nombre": "Casa Tapia Boutique",
+   "tipo": "Hotel boutique",
+   "ciudad": "Barichara",
+   "rnt": "RNT 00000",
+   "icono": "bi-house-heart-fill",
+   "whatsapp": "573000000002"
+  },
+  {
+   "nombre": "Glamping Los Santos",
+   "tipo": "Glamping",
+   "ciudad": "Mesa de Los Santos",
+   "rnt": "RNT 00000",
+   "icono": "bi-tree-fill",
+   "whatsapp": "573000000003"
+  },
+  {
+   "nombre": "Ruta Comunera Tours",
+   "tipo": "Agencia de turismo cultural",
+   "ciudad": "El Socorro",
+   "rnt": "RNT 00000",
+   "icono": "bi-flag-fill",
+   "whatsapp": "573000000004"
+  }
+ ],
+ "actividades": [
+  {
+   "id": "parapente",
+   "titulo": "Parapente biplaza",
+   "tipo": "aire",
+   "lugar": "Mesa de los Santos · Chicamocha",
+   "precio": 180000,
+   "duracion": "20–30 min",
+   "dificultad": "Baja",
+   "desc": "Vuela sobre el cañón con un piloto certificado. Solo necesitas ganas y calzado cerrado.",
+   "img": "parapente",
+   "sello": "a-parapente",
+   "c1": "#C8963E",
+   "c2": "#8B5E3C",
+   "destino": "mesa-de-los-santos"
+  },
+  {
+   "id": "rafting",
+   "titulo": "Rafting en el río Fonce",
+   "tipo": "agua",
+   "lugar": "San Gil",
+   "precio": 85000,
+   "duracion": "2–3 h",
+   "dificultad": "Media",
+   "desc": "Rápidos de clase II–III con guías, casco y chaleco. Incluye transporte desde el pueblo.",
+   "img": "rafting",
+   "sello": "a-rafting",
+   "c1": "#2F6D7C",
+   "c2": "#1E3A2A",
+   "destino": "san-gil"
+  },
+  {
+   "id": "teleferico",
+   "titulo": "Teleférico del cañón",
+   "tipo": "aire",
+   "lugar": "Parque Nacional del Chicamocha",
+   "precio": 75000,
+   "duracion": "3–5 h",
+   "dificultad": "Baja",
+   "desc": "Cruza el cañón en cabina, con miradores, cablevuelo y gastronomía típica en el parque.",
+   "img": "teleferico",
+   "sello": "a-teleferico",
+   "c1": "#B5593A",
+   "c2": "#4A2E1F",
+   "destino": "panachi"
+  },
+  {
+   "id": "cueva",
+   "titulo": "Espeleología en cavernas",
+   "tipo": "tierra",
+   "lugar": "San Gil y alrededores",
+   "precio": 70000,
+   "duracion": "2–3 h",
+   "dificultad": "Media",
+   "desc": "Recorre galerías con estalactitas con casco y linterna frontal. Se incluye guía y equipo.",
+   "img": null,
+   "sello": "a-cueva",
+   "c1": "#5A3A24",
+   "c2": "#2A170C",
+   "destino": "san-gil"
+  },
+  {
+   "id": "camino",
+   "titulo": "Camino Real Barichara–Guane",
+   "tipo": "tierra",
+   "lugar": "Barichara",
+   "precio": 0,
+   "duracion": "2–3 h",
+   "dificultad": "Baja",
+   "desc": "Un sendero empedrado del siglo XIX entre cactus y miradores. Guía local opcional.",
+   "img": "camino",
+   "sello": "a-camino",
+   "c1": "#8B5E3C",
+   "c2": "#3F7A47",
+   "destino": "barichara"
+  },
+  {
+   "id": "senderismo",
+   "titulo": "Senderismo en Santurbán",
+   "tipo": "tierra",
+   "lugar": "Páramo de Santurbán",
+   "precio": 60000,
+   "duracion": "6–8 h",
+   "dificultad": "Alta",
+   "desc": "Lagunas, frailejones y niebla a más de 3.500 m. Requiere guía y buena aclimatación.",
+   "img": "santurban",
+   "sello": "a-senderismo",
+   "c1": "#2E5A3F",
+   "c2": "#1D3557",
+   "destino": "santurban"
+  },
+  {
+   "id": "lancha",
+   "titulo": "Paseo en lancha",
+   "tipo": "agua",
+   "lugar": "Embalse de Topocoro",
+   "precio": 45000,
+   "duracion": "1–2 h",
+   "dificultad": "Baja",
+   "desc": "Navega el embalse rodeado de montañas y termina el día con atardecer en el agua.",
+   "img": "topocoro",
+   "sello": "a-lancha",
+   "c1": "#4C8F9B",
+   "c2": "#2F6D7C",
+   "destino": "topocoro"
+  },
+  {
+   "id": "gachas",
+   "titulo": "Baño en Las Gachas",
+   "tipo": "agua",
+   "lugar": "Guadalupe",
+   "precio": 15000,
+   "duracion": "2–3 h",
+   "dificultad": "Baja",
+   "desc": "Un río con fondo de colores: rojo, amarillo y verde. Pozos tranquilos para refrescarte.",
+   "img": "gachas",
+   "sello": "a-gachas",
+   "c1": "#B5593A",
+   "c2": "#E0B24A",
+   "destino": "las-gachas"
+  }
+ ],
+ "mosaico": [
+  {
+   "foto": "cabrito",
+   "titulo": "Cabrito",
+   "sub": "Parque del Chicamocha"
+  },
+  {
+   "foto": "mute",
+   "titulo": "Mute santandereano",
+   "sub": "Sopa de las seis carnes"
+  },
+  {
+   "foto": "pepitoria",
+   "titulo": "Pepitoria",
+   "sub": "Arroz de menudencias"
+  },
+  {
+   "foto": "hormiga",
+   "titulo": "Hormiga culona",
+   "sub": "Delicia de Santander"
+  }
+ ],
+ "consejos": [
+  {
+   "icono": "bi-calendar2-check",
+   "titulo": "Cuándo ir",
+   "texto": "De diciembre a marzo y de julio a agosto llueve menos. Para parapente y rafting, reserva con anticipación en temporada alta."
+  },
+  {
+   "icono": "bi-backpack2",
+   "titulo": "Qué llevar",
+   "texto": "Ropa fresca para el cañón y abrigo para el páramo. Protector solar, gorra, calzado cerrado y una botella reutilizable."
+  },
+  {
+   "icono": "bi-bus-front",
+   "titulo": "Cómo moverte",
+   "texto": "Desde Bucaramanga hay buses a San Gil, Barichara y Girón. Para páramos y miradores es mejor un tour o un carro particular."
+  },
+  {
+   "icono": "bi-shield-check",
+   "titulo": "Viaja responsable",
+   "texto": "Contrata operadores con RNT, no te acerques a los frailejones y deja cada sendero como lo encontraste."
+  }
+ ]
+}

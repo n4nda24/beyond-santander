@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Beyond Santander">
+  <defs>
+    <clipPath id="c"><circle cx="32" cy="32" r="31"/></clipPath>
+    <linearGradient id="cielo" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F5D3F"/><stop offset="1" stop-color="#1F3D2B"/></linearGradient>
+  </defs>
+  <circle cx="32" cy="32" r="31" fill="url(#cielo)"/>
+  <g clip-path="url(#c)">
+    <circle cx="43" cy="22" r="6.5" fill="#D9A653"/>
+    <path d="M-2 34 L16 26 L27 36 L31 66 L-2 66Z" fill="#F6F0E4"/>
+    <path d="M66 30 L48 24 L37 36 L33 66 L66 66Z" fill="#B07B4F"/>
+    <path d="M-2 46 L14 40 L28 50 L31 66 L-2 66Z" fill="#8FAE7E"/>
+    <path d="M66 44 L50 38 L39 50 L34 66 L66 66Z" fill="#7A4E2D"/>
+    <path d="M32 40 C30 48 34 52 31 66" stroke="#9CC7BE" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+    <path d="M6 16 L58 20" stroke="#F6F0E4" stroke-width="1" fill="none" opacity=".9"/>
+    <g transform="translate(30 17.5)"><rect x="-3" y="1.5" width="6" height="4.5" rx="1" fill="#D9A653"/><path d="M0 0v1.5" stroke="#F6F0E4" stroke-width="1"/></g>
+  </g>
+  <circle cx="32" cy="32" r="30.4" fill="none" stroke="#D9A653" stroke-width="1.2" opacity=".85"/>
+</svg>

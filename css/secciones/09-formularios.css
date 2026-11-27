@@ -1,0 +1,37 @@
+/* FORMULARIOS, ALIADOS Y FAQ BASE */
+.form-card { background: #fff; border: 1px solid var(--linea); border-radius: 2rem; padding: clamp(1.5rem, 4vw, 3rem); box-shadow: var(--sombra); position: relative; }
+.form-label { font-weight: 600; font-size: .86rem; color: var(--cafe); }
+.form-label .req { color: #a4452a; }
+.campo { position: relative; }
+.campo .ico { position: absolute; left: 1rem; top: 2.6rem; color: var(--tierra); pointer-events: none; }
+.campo .form-control, .campo .form-select { padding-left: 2.6rem; }
+.campo textarea.form-control { padding-left: 1rem; }
+.form-control.is-valid, .form-select.is-valid { border-color: var(--selva); background-image: none; }
+.form-control.is-invalid, .form-select.is-invalid { border-color: #b3392a; background-image: none; animation: sacudir .4s; }
+.msg-error { color: #b3392a; font-size: .82rem; margin-top: .3rem; display: none; }
+.form-check-input:checked { background-color: var(--selva); border-color: var(--selva); }
+.check-tarjeta { position: relative; }
+.check-tarjeta input { position: absolute; opacity: 0; }
+.check-tarjeta label { display: flex; align-items: center; gap: .5rem; padding: .6rem 1.1rem; border-radius: 999px; border: 1px solid var(--linea); cursor: pointer; transition: .3s; font-weight: 500; font-size: .92rem; }
+.check-tarjeta label:hover { border-color: var(--selva); }
+.check-tarjeta input:checked + label { background: var(--selva); color: var(--papel); border-color: var(--selva); }
+.check-tarjeta input:focus-visible + label { outline: 3px solid var(--ocre); }
+.contador { font-size: .78rem; color: var(--suave); }
+.drop-zona { border: 1.5px dashed rgba(74, 46, 31, .3); border-radius: 1.2rem; padding: 1.6rem; text-align: center; transition: .3s; cursor: pointer; background: var(--crema); }
+.drop-zona:hover, .drop-zona.arrastre { border-color: var(--selva); background: #fff; }
+.drop-zona i { font-size: 2rem; color: var(--tierra); }
+.alerta-dinamica { border-radius: 1.2rem; padding: 1.3rem 1.5rem; display: none; align-items: flex-start; gap: 1rem; }
+.alerta-dinamica.ok { display: flex; background: #e6efe0; color: #1e3a2a; border: 1px solid #b9d0ae; animation: aparecer .6s; }
+.alerta-dinamica.error { display: flex; background: #f6e5df; color: #6e2a1b; border: 1px solid #e3b9ac; animation: sacudir .5s; }
+.alerta-dinamica i { font-size: 1.6rem; }
+.rango-val { font-weight: 700; color: var(--selva); }
+input[type="range"] { accent-color: var(--selva); }
+.aliado { background: #fff; border: 1px solid var(--linea); border-radius: var(--radio); padding: 1.6rem; height: 100%; transition: .4s; }
+.aliado:hover { transform: translateY(-6px); box-shadow: var(--sombra); }
+.aliado .ico { width: 50px; height: 50px; display: grid; place-items: center; border-radius: 50%; background: var(--salvia); color: var(--selva); font-size: 1.3rem; margin-bottom: .9rem; }
+.btn-wa { background: transparent; color: var(--selva); border: 1px solid var(--selva); border-radius: 999px; font-weight: 600; font-size: .88rem; padding: .45rem 1.1rem; transition: .3s; display: inline-block; }
+.btn-wa:hover { background: var(--selva); color: var(--papel); }
+.accordion-item { border: 0; border-bottom: 1px solid var(--linea) !important; border-radius: 0 !important; background: transparent; }
+.accordion-button { font-family: var(--f-titulo); font-size: 1.5rem; font-weight: 500; background: transparent !important; color: var(--bosque) !important; box-shadow: none !important; padding: 1.4rem 0; }
+.accordion-body { padding: 0 0 1.5rem; color: var(--suave); }
+

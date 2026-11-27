@@ -1,0 +1,34 @@
+/* HERO Y ANIMACIONES DE ESCENA */
+.hero { position: relative; min-height: min(100vh, 980px); padding-top: 150px; background: linear-gradient(180deg, #F8F3E7 0%, #EFE6D0 62%, #E5D9BC 100%); overflow: hidden; isolation: isolate; display: flex; flex-direction: column; }
+.hero-texto { text-align: center; position: relative; z-index: 3; }
+.hero h1 { font-size: clamp(2.8rem, 6.2vw, 5.6rem); font-weight: 500; margin: 1.1rem auto 1.2rem; max-width: 15ch; }
+.hero h1 em { font-style: italic; color: var(--selva); }
+.hero .lead-s { margin: 0 auto; }
+.hero-escena { position: absolute; left: 0; right: 0; bottom: 0; z-index: 1; line-height: 0; }
+.hero-escena svg { width: 100%; height: auto; min-height: 330px; display: block; }
+.hero-pad { flex: 1; min-height: clamp(200px, 26vw, 360px); }
+
+.nube { animation: deriva 80s linear infinite; }
+.nube.n2 { animation-duration: 110s; animation-delay: -40s; }
+.nube.n3 { animation-duration: 95s; animation-delay: -70s; }
+.condor { animation: vuelo 70s linear infinite; }
+.condor.c2 { animation-duration: 95s; animation-delay: -45s; }
+.condor .ala { animation: aleteo 2.6s ease-in-out infinite alternate; transform-origin: center; transform-box: fill-box; }
+.sol { animation: respira 8s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+.flota { animation: flota 5s ease-in-out infinite; }
+.flota.d1 { animation-delay: -1.2s; } .flota.d2 { animation-delay: -2.4s; } .flota.d3 { animation-delay: -3.6s; }
+.hormiga { animation: camina 34s linear infinite; }
+.hormiga.h2 { animation-duration: 42s; animation-delay: -14s; }
+.hormiga.h3 { animation-duration: 38s; animation-delay: -26s; animation-direction: reverse; }
+.hormiga .cuerpo { animation: paso .5s ease-in-out infinite alternate; }
+.vapor path { stroke-dasharray: 6 8; animation: humo 3.2s linear infinite; }
+.vapor path:nth-child(2) { animation-delay: -1s; } .vapor path:nth-child(3) { animation-delay: -2s; }
+@keyframes deriva { from { transform: translateX(-300px); } to { transform: translateX(1900px); } }
+@keyframes vuelo { from { transform: translate(-200px, 0); } 50% { transform: translate(800px, -40px); } to { transform: translate(1800px, 10px); } }
+@keyframes aleteo { from { transform: scaleY(1); } to { transform: scaleY(.55); } }
+@keyframes respira { 50% { transform: scale(1.06); opacity: .85; } }
+@keyframes flota { 50% { transform: translateY(-7px); } }
+@keyframes camina { from { transform: translateX(0); } to { transform: translateX(560px); } }
+@keyframes paso { to { transform: translateY(-2px) rotate(1.5deg); } }
+@keyframes humo { to { stroke-dashoffset: -28; } }
+

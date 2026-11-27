@@ -1,0 +1,31 @@
+/* NAVBAR */
+.navbar-bs { position: fixed; top: 18px; left: 0; right: 0; z-index: 1030; padding: 0; pointer-events: none; }
+.navbar-bs .container { pointer-events: auto; background: rgba(251, 248, 241, .88); backdrop-filter: blur(16px); border: 1px solid rgba(74, 46, 31, .1); border-radius: 999px; padding: .55rem .6rem .55rem 1.2rem; max-width: 1180px; box-shadow: 0 10px 30px -18px rgba(30, 58, 42, .5); }
+.navbar-brand { display: flex; align-items: center; gap: .65rem; padding: 0; margin: 0; color: var(--bosque) !important; }
+.navbar-brand img { width: 44px; height: 44px; transition: transform .6s; }
+.navbar-brand:hover img { transform: rotate(-12deg); }
+.brand-text { font-family: var(--f-titulo); font-size: 1.55rem; font-weight: 600; letter-spacing: -.01em; line-height: 1; }
+.brand-text em { display: block; font-size: .62rem; letter-spacing: .32em; text-transform: uppercase; font-family: var(--f-texto); font-style: normal; font-weight: 600; color: var(--tierra); margin-top: .25rem; }
+.navbar-bs .nav-link { position: relative; font-weight: 500; font-size: .93rem; color: var(--texto) !important; padding: .5rem .95rem !important; }
+.navbar-bs .nav-link::after { content: ""; position: absolute; left: .95rem; right: .95rem; bottom: .2rem; height: 1px; background: var(--ocre); transform: scaleX(0); transition: transform .3s; transform-origin: left; }
+.navbar-bs .nav-link:hover::after, .navbar-bs .nav-link.active::after { transform: scaleX(1); }
+.navbar-bs .nav-link.active { color: var(--selva) !important; }
+.navbar-toggler { border: 0; font-size: 1.7rem; color: var(--bosque); padding: 0 .6rem; }
+.navbar-toggler:focus { box-shadow: none; }
+.navbar-bs .btn-cta { padding: .6rem 1.3rem; }
+@media (max-width: 991.98px) {
+  .navbar-bs { top: 0; }
+  .navbar-bs .container { width: 100%; max-width: 100%; border-top: 0; border-radius: 0 0 1.6rem 1.6rem; padding: .5rem 1rem; }
+  .navbar-collapse { padding: 1rem .5rem .8rem; }
+}
+
+.navbar-bs .btn-cta { white-space: nowrap; }
+/* pantallas medianas (tabletas en horizontal): menú más compacto para que todo quepa en una línea */
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  .navbar-bs .container { padding-left: .9rem; }
+  .navbar-bs .nav-link { padding: .5rem .55rem !important; font-size: .88rem; }
+  .navbar-bs .nav-link::after { left: .55rem; right: .55rem; }
+  .navbar-bs .btn-cta { padding: .55rem 1rem; }
+  .brand-text { font-size: 1.35rem; }
+  .navbar-brand img { width: 38px; height: 38px; }
+}
